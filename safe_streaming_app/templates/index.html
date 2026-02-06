@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safe Streaming App Skeleton</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Streaming App Skeleton (Policy-Safe)</h1>
+      <p>
+        This scaffold includes API routes for authentication, uploads, search,
+        moderation flags, and billing placeholders.
+      </p>
+      <ul>
+        <li><code>POST /api/register</code></li>
+        <li><code>POST /api/login</code></li>
+        <li><code>POST /api/videos</code></li>
+        <li><code>GET /api/videos/&lt;id&gt;</code></li>
+        <li><code>GET /api/search?q=...</code></li>
+        <li><code>POST /api/moderation/flag</code></li>
+        <li><code>POST /api/billing/checkout-session</code></li>
+      </ul>
+      <p class="note">
+        Note: This is a starter structure. Add secure password hashing, CSRF
+        protection, object storage, and a real payment provider integration
+        before production.
+      </p>
+    </main>
+  </body>
+</html>
